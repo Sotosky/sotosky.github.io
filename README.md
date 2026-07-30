@@ -1,1 +1,0 @@
-# sotosky.github.io
